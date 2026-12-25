@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" role="img" aria-label="About Pritam as a git log">
+<title>About Pritam as a git log</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2129;--ink:#f0f6fc;--muted:#9aa7b4;
+--line:#30363d;--r0:#2a1215;--r1:#5c161c;--r2:#8f1d26;--r3:#c62833;--r4:#ff4757;--accent:#ff4757}
+@media (prefers-color-scheme: light){:root{--bg:#ffffff;--panel:#fff5f5;--panel2:#ffecec;--ink:#1f2328;--muted:#59636e;
+--line:#f0d4d4;--r0:#ffe3e3;--r1:#ffb3b3;--r2:#ff7b7b;--r3:#e5383b;--r4:#ba1826;--accent:#d90429}}
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mono{font-family:ui-monospace,'SF Mono',Consolas,monospace}
+.muted{fill:var(--muted)} .accent{fill:var(--accent)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel);stroke:var(--line)} .panel2{fill:var(--panel2)}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease forwards}
+.rise{opacity:0;animation:rise .7s ease forwards}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.sq,.rise{opacity:1;animation:none}.cursor,.pulse{animation:none}}
+</style>
+<rect class="bg" width="880" height="374" rx="14"/>
+<rect class="panel" x="28" y="20" width="824" height="334" rx="14"/>
+<circle cx="56" cy="44" r="7" fill="#ff5f57"/>
+<circle cx="80" cy="44" r="7" fill="#febc2e"/>
+<circle cx="104" cy="44" r="7" fill="#28c840"/>
+<text x="140" y="49" font-size="13" class="mono muted">pritam@github: ~/about</text>
+<text x="52" y="88" font-size="16.5" class="mono accent rise" font-weight="700" style="animation-delay:0.15s">$ git log --graph --oneline pritam</text>
+<text x="52" y="117" font-size="16.5" class="mono  rise" style="animation-delay:0.31s">* a41f9c2  built 41 projects across web, apps and content</text>
+<text x="52" y="146" font-size="16.5" class="mono  rise" style="animation-delay:0.47s">* 4yrs0exp 4 years: design, frontend, photo, video, editing</text>
+<text x="52" y="175" font-size="16.5" class="mono  rise" style="animation-delay:0.63s">* n01rcafe NOIR Cafe QR ordering: customer / chef / admin, Firebase sync</text>
+<text x="52" y="204" font-size="16.5" class="mono  rise" style="animation-delay:0.79s">* sp4live  Kolkata Spa client site live, self-customisable admin</text>
+<text x="52" y="233" font-size="16.5" class="mono  rise" style="animation-delay:0.95s">* l1qu1d   Liquid Chat: Kotlin Android messaging, glass UI</text>
+<text x="52" y="262" font-size="16.5" class="mono  rise" style="animation-delay:1.11s">* cart00n  Cartoon Hub: original animated shorts, 3 platforms</text>
+<text x="52" y="291" font-size="16.5" class="mono  rise" style="animation-delay:1.27s">* daily10  shipping new sell-ready projects on GitHub every day</text>
+<text x="52" y="320" font-size="16.5" class="mono accent rise" style="animation-delay:1.43s">* HEAD -&gt; main  premium, fast on a phone, nothing blank</text>
+<text x="52" y="349" font-size="16.5" class="mono accent">$ <tspan class="cursor">&#9612;</tspan></text>
+</svg>

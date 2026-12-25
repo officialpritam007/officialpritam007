@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-label="about">
+<title>about</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2129;--ink:#f0f6fc;--muted:#9aa7b4;
+--line:#30363d;--r0:#2a1215;--r1:#5c161c;--r2:#8f1d26;--r3:#c62833;--r4:#ff4757;--accent:#ff4757}
+@media (prefers-color-scheme: light){:root{--bg:#ffffff;--panel:#fff5f5;--panel2:#ffecec;--ink:#1f2328;--muted:#59636e;
+--line:#f0d4d4;--r0:#ffe3e3;--r1:#ffb3b3;--r2:#ff7b7b;--r3:#e5383b;--r4:#ba1826;--accent:#d90429}}
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mono{font-family:ui-monospace,'SF Mono',Consolas,monospace}
+.muted{fill:var(--muted)} .accent{fill:var(--accent)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel);stroke:var(--line)} .panel2{fill:var(--panel2)}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease forwards}
+.rise{opacity:0;animation:rise .7s ease forwards}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.sq,.rise{opacity:1;animation:none}.cursor,.pulse{animation:none}}
+</style>
+<rect class="bg" width="880" height="112" rx="14"/>
+<rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="var(--r1)" style="animation-delay:0.00s"/>
+<rect class="sq" x="45" y="26" width="12" height="12" rx="3" fill="var(--r2)" style="animation-delay:0.07s"/>
+<rect class="sq" x="62" y="26" width="12" height="12" rx="3" fill="var(--r3)" style="animation-delay:0.14s"/>
+<rect class="sq" x="79" y="26" width="12" height="12" rx="3" fill="var(--r4)" style="animation-delay:0.21s"/>
+<rect class="sq" x="96" y="26" width="12" height="12" rx="3" fill="var(--r1)" style="animation-delay:0.28s"/>
+<rect class="sq" x="113" y="26" width="12" height="12" rx="3" fill="var(--r2)" style="animation-delay:0.35s"/>
+<rect class="sq" x="130" y="26" width="12" height="12" rx="3" fill="var(--r3)" style="animation-delay:0.42s"/>
+<rect class="sq" x="147" y="26" width="12" height="12" rx="3" fill="var(--r4)" style="animation-delay:0.49s"/>
+<rect class="sq" x="164" y="26" width="12" height="12" rx="3" fill="var(--r1)" style="animation-delay:0.56s"/>
+<text x="28" y="78" font-size="27" font-weight="800" letter-spacing="1" class="rise" style="animation-delay:.25s">about</text>
+<text x="852" y="78" text-anchor="end" font-size="14" class="mono muted rise" style="animation-delay:.4s">git log --graph</text>
+<rect x="28" y="94" width="824" height="2" fill="var(--r2)" opacity=".55"/>
+</svg>

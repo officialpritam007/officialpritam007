@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 294" width="880" height="294" role="img" aria-label="Stack: JavaScript React HTML CSS GSAP Three.js Tailwind Supabase Firebase Kotlin Figma Netlify Git">
+<title>Stack: JavaScript React HTML CSS GSAP Three.js Tailwind Supabase Firebase Kotlin Figma Netlify Git</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2129;--ink:#f0f6fc;--muted:#9aa7b4;
+--line:#30363d;--r0:#2a1215;--r1:#5c161c;--r2:#8f1d26;--r3:#c62833;--r4:#ff4757;--accent:#ff4757}
+@media (prefers-color-scheme: light){:root{--bg:#ffffff;--panel:#fff5f5;--panel2:#ffecec;--ink:#1f2328;--muted:#59636e;
+--line:#f0d4d4;--r0:#ffe3e3;--r1:#ffb3b3;--r2:#ff7b7b;--r3:#e5383b;--r4:#ba1826;--accent:#d90429}}
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mono{font-family:ui-monospace,'SF Mono',Consolas,monospace}
+.muted{fill:var(--muted)} .accent{fill:var(--accent)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel);stroke:var(--line)} .panel2{fill:var(--panel2)}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease forwards}
+.rise{opacity:0;animation:rise .7s ease forwards}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.sq,.rise{opacity:1;animation:none}.cursor,.pulse{animation:none}}
+</style>
+<rect class="bg" width="880" height="294" rx="14"/>
+<g class="rise" style="animation-delay:0.00s">
+<rect class="panel" x="28" y="22" width="196" height="74" rx="12"/>
+<rect x="42" y="36" width="46" height="46" rx="9" fill="var(--r1)"/>
+<text x="65" y="66" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">JS</text>
+<text x="102" y="67" font-size="17" font-weight="700">JavaScript</text></g>
+<g class="rise" style="animation-delay:0.08s">
+<rect class="panel" x="237" y="22" width="196" height="74" rx="12"/>
+<rect x="251" y="36" width="46" height="46" rx="9" fill="var(--r2)"/>
+<text x="274" y="66" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Re</text>
+<text x="311" y="67" font-size="17" font-weight="700">React</text></g>
+<g class="rise" style="animation-delay:0.16s">
+<rect class="panel" x="446" y="22" width="196" height="74" rx="12"/>
+<rect x="460" y="36" width="46" height="46" rx="9" fill="var(--r3)"/>
+<text x="483" y="66" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">&lt;/&gt;</text>
+<text x="520" y="67" font-size="17" font-weight="700">HTML / CSS</text></g>
+<g class="rise" style="animation-delay:0.24s">
+<rect class="panel" x="655" y="22" width="196" height="74" rx="12"/>
+<rect x="669" y="36" width="46" height="46" rx="9" fill="var(--r4)"/>
+<text x="692" y="66" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">GS</text>
+<text x="729" y="67" font-size="17" font-weight="700">GSAP</text></g>
+<g class="rise" style="animation-delay:0.32s">
+<rect class="panel" x="28" y="110" width="196" height="74" rx="12"/>
+<rect x="42" y="124" width="46" height="46" rx="9" fill="var(--r1)"/>
+<text x="65" y="154" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">3D</text>
+<text x="102" y="155" font-size="17" font-weight="700">Three.js</text></g>
+<g class="rise" style="animation-delay:0.40s">
+<rect class="panel" x="237" y="110" width="196" height="74" rx="12"/>
+<rect x="251" y="124" width="46" height="46" rx="9" fill="var(--r2)"/>
+<text x="274" y="154" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Tw</text>
+<text x="311" y="155" font-size="17" font-weight="700">Tailwind</text></g>
+<g class="rise" style="animation-delay:0.48s">
+<rect class="panel" x="446" y="110" width="196" height="74" rx="12"/>
+<rect x="460" y="124" width="46" height="46" rx="9" fill="var(--r3)"/>
+<text x="483" y="154" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Sb</text>
+<text x="520" y="155" font-size="17" font-weight="700">Supabase</text></g>
+<g class="rise" style="animation-delay:0.56s">
+<rect class="panel" x="655" y="110" width="196" height="74" rx="12"/>
+<rect x="669" y="124" width="46" height="46" rx="9" fill="var(--r4)"/>
+<text x="692" y="154" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Fb</text>
+<text x="729" y="155" font-size="17" font-weight="700">Firebase</text></g>
+<g class="rise" style="animation-delay:0.64s">
+<rect class="panel" x="28" y="198" width="196" height="74" rx="12"/>
+<rect x="42" y="212" width="46" height="46" rx="9" fill="var(--r1)"/>
+<text x="65" y="242" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Kt</text>
+<text x="102" y="243" font-size="17" font-weight="700">Kotlin</text></g>
+<g class="rise" style="animation-delay:0.72s">
+<rect class="panel" x="237" y="198" width="196" height="74" rx="12"/>
+<rect x="251" y="212" width="46" height="46" rx="9" fill="var(--r2)"/>
+<text x="274" y="242" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Fi</text>
+<text x="311" y="243" font-size="17" font-weight="700">Figma</text></g>
+<g class="rise" style="animation-delay:0.80s">
+<rect class="panel" x="446" y="198" width="196" height="74" rx="12"/>
+<rect x="460" y="212" width="46" height="46" rx="9" fill="var(--r3)"/>
+<text x="483" y="242" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Nf</text>
+<text x="520" y="243" font-size="17" font-weight="700">Netlify</text></g>
+<g class="rise" style="animation-delay:0.88s">
+<rect class="panel" x="655" y="198" width="196" height="74" rx="12"/>
+<rect x="669" y="212" width="46" height="46" rx="9" fill="var(--r4)"/>
+<text x="692" y="242" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff" class="mono">Git</text>
+<text x="729" y="243" font-size="17" font-weight="700">Git</text></g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" width="880" height="422" role="img" aria-label="Selected work: NOIR Cafe, Kolkata Spa, Liquid Chat, Cartoon Hub, Wok Chinese Kitchen, Portfolio">
+<title>Selected work: NOIR Cafe, Kolkata Spa, Liquid Chat, Cartoon Hub, Wok Chinese Kitchen, Portfolio</title><style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2129;--ink:#f0f6fc;--muted:#9aa7b4;
+--line:#30363d;--r0:#2a1215;--r1:#5c161c;--r2:#8f1d26;--r3:#c62833;--r4:#ff4757;--accent:#ff4757}
+@media (prefers-color-scheme: light){:root{--bg:#ffffff;--panel:#fff5f5;--panel2:#ffecec;--ink:#1f2328;--muted:#59636e;
+--line:#f0d4d4;--r0:#ffe3e3;--r1:#ffb3b3;--r2:#ff7b7b;--r3:#e5383b;--r4:#ba1826;--accent:#d90429}}
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mono{font-family:ui-monospace,'SF Mono',Consolas,monospace}
+.muted{fill:var(--muted)} .accent{fill:var(--accent)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel);stroke:var(--line)} .panel2{fill:var(--panel2)}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease forwards}
+.rise{opacity:0;animation:rise .7s ease forwards}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.sq,.rise{opacity:1;animation:none}.cursor,.pulse{animation:none}}
+</style>
+<rect class="bg" width="880" height="422" rx="14"/>
+<g class="rise" style="animation-delay:0.00s">
+<rect class="panel" x="28" y="20" width="405" height="118" rx="14"/>
+<rect x="44" y="36" width="52" height="52" rx="10" fill="var(--r1)"/>
+<text x="70" y="69" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">QR</text>
+<text x="112" y="62" font-size="19" font-weight="800">NOIR Cafe</text>
+<text x="112" y="88" font-size="14" class="muted">QR table ordering: customer, chef and</text>
+<text x="112" y="108" font-size="14" class="muted">owner-admin pages, real-time Firebase sync.</text><rect class="sq" x="409" y="36" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:0.25s"/><rect class="sq" x="392" y="36" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.32s"/><rect class="sq" x="375" y="36" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.39s"/><rect class="sq" x="358" y="36" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.46s"/></g>
+<g class="rise" style="animation-delay:0.11s">
+<rect class="panel" x="447" y="20" width="405" height="118" rx="14"/>
+<rect x="463" y="36" width="52" height="52" rx="10" fill="var(--r2)"/>
+<text x="489" y="69" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">SPA</text>
+<text x="531" y="62" font-size="19" font-weight="800">Kolkata Spa</text>
+<text x="531" y="88" font-size="14" class="muted">Live client website, fully self-customisable</text>
+<text x="531" y="108" font-size="14" class="muted">from a hidden protected admin panel.</text><rect class="sq" x="828" y="36" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.37s"/><rect class="sq" x="811" y="36" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.44s"/><rect class="sq" x="794" y="36" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.51s"/><rect class="sq" x="777" y="36" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:0.58s"/></g>
+<g class="rise" style="animation-delay:0.22s">
+<rect class="panel" x="28" y="152" width="405" height="118" rx="14"/>
+<rect x="44" y="168" width="52" height="52" rx="10" fill="var(--r3)"/>
+<text x="70" y="201" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">LC</text>
+<text x="112" y="194" font-size="19" font-weight="800">Liquid Chat</text>
+<text x="112" y="220" font-size="14" class="muted">Kotlin Android messaging app with an</text>
+<text x="112" y="240" font-size="14" class="muted">iOS-style glass interface.</text><rect class="sq" x="409" y="168" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.49s"/><rect class="sq" x="392" y="168" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.56s"/><rect class="sq" x="375" y="168" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:0.63s"/><rect class="sq" x="358" y="168" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.70s"/></g>
+<g class="rise" style="animation-delay:0.33s">
+<rect class="panel" x="447" y="152" width="405" height="118" rx="14"/>
+<rect x="463" y="168" width="52" height="52" rx="10" fill="var(--r4)"/>
+<text x="489" y="201" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">CH</text>
+<text x="531" y="194" font-size="19" font-weight="800">Cartoon Hub</text>
+<text x="531" y="220" font-size="14" class="muted">Original animated shorts published on</text>
+<text x="531" y="240" font-size="14" class="muted">YouTube, Instagram and Facebook.</text><rect class="sq" x="828" y="168" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.61s"/><rect class="sq" x="811" y="168" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:0.68s"/><rect class="sq" x="794" y="168" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.75s"/><rect class="sq" x="777" y="168" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.82s"/></g>
+<g class="rise" style="animation-delay:0.44s">
+<rect class="panel" x="28" y="284" width="405" height="118" rx="14"/>
+<rect x="44" y="300" width="52" height="52" rx="10" fill="var(--r1)"/>
+<text x="70" y="333" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">WOK</text>
+<text x="112" y="326" font-size="19" font-weight="800">Wok Chinese Kitchen</text>
+<text x="112" y="352" font-size="14" class="muted">Premium restaurant website with menu book,</text>
+<text x="112" y="372" font-size="14" class="muted">ordering flow and 3D gallery.</text><rect class="sq" x="409" y="300" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:0.73s"/><rect class="sq" x="392" y="300" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.80s"/><rect class="sq" x="375" y="300" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.87s"/><rect class="sq" x="358" y="300" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.94s"/></g>
+<g class="rise" style="animation-delay:0.55s">
+<rect class="panel" x="447" y="284" width="405" height="118" rx="14"/>
+<rect x="463" y="300" width="52" height="52" rx="10" fill="var(--r2)"/>
+<text x="489" y="333" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" class="mono">41</text>
+<text x="531" y="326" font-size="19" font-weight="800">Portfolio</text>
+<text x="531" y="352" font-size="14" class="muted">All 41 projects, services and contact,</text>
+<text x="531" y="372" font-size="14" class="muted">in one place.</text><rect class="sq" x="828" y="300" width="11" height="11" rx="3" fill="var(--r2)" style="animation-delay:0.85s"/><rect class="sq" x="811" y="300" width="11" height="11" rx="3" fill="var(--r3)" style="animation-delay:0.92s"/><rect class="sq" x="794" y="300" width="11" height="11" rx="3" fill="var(--r4)" style="animation-delay:0.99s"/><rect class="sq" x="777" y="300" width="11" height="11" rx="3" fill="var(--r1)" style="animation-delay:1.06s"/></g>
+</svg>
